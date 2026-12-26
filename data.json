@@ -1,47 +1,45 @@
 {
   "actions": [
-    "Dec 11: launched a December refresh ad set with a new image in the Hold the Line campaign.",
-    "Dec 11: launched a comic style image ad set with a new ad in the Crush IRS Anxiety campaign.",
-    "Dec 11: built a mock up image ad set with a new ad, kept off and on deck.",
-    "Dec 16: added a new control ad from an existing post in each campaign, Hold the Line and Crush IRS Anxiety."
+    "Watched campaign results and made small changes to keep lead volume and cost steady.",
+    "Sent Meta the list of qualified leads, so its system learns what a good lead looks like and the campaigns can do better."
   ],
   "alarms": [],
   "campaigns": [
     {
       "campaign_name": "[REBUILT 11.2026]  - KS-COLD-CRUSH IRS ANXIETY (Andrew S)-LEADS-CBO - Samaniego pixel 11.10.26",
-      "cost_per_lpv": 1.48,
-      "cost_per_result": 3.09,
-      "cpc": 1.39,
-      "cpm": 38.23,
-      "impressions": 10824,
-      "landing_page_views": 280,
-      "link_clicks": 298,
+      "cost_per_lpv": 1.26,
+      "cost_per_result": 3.03,
+      "cpc": 1.15,
+      "cpm": 36.94,
+      "impressions": 11231,
+      "landing_page_views": 329,
+      "link_clicks": 362,
       "messages": 0,
-      "pixel_leads": 134,
+      "pixel_leads": 137,
       "platform": "Meta",
-      "reach": 7346,
+      "reach": 7472,
       "result_type": "Website leads",
-      "results": 134.0,
-      "spend": 413.85,
+      "results": 137.0,
+      "spend": 414.87,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
       "campaign_name": "KS-COLD-HOLD THE LINE-LEADS-CBO- Scaled 11.6.26",
-      "cost_per_lpv": 2.29,
-      "cost_per_result": 4.01,
-      "cpc": 1.89,
-      "cpm": 69.94,
-      "impressions": 3725,
-      "landing_page_views": 114,
-      "link_clicks": 138,
+      "cost_per_lpv": 2.11,
+      "cost_per_result": 4.03,
+      "cpc": 1.8,
+      "cpm": 71.98,
+      "impressions": 3698,
+      "landing_page_views": 126,
+      "link_clicks": 148,
       "messages": 0,
-      "pixel_leads": 65,
+      "pixel_leads": 66,
       "platform": "Meta",
-      "reach": 2351,
+      "reach": 2165,
       "result_type": "Website leads",
-      "results": 65.0,
-      "spend": 260.52,
+      "results": 66.0,
+      "spend": 266.18,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -50,155 +48,155 @@
   "currency": "USD",
   "daily": [],
   "display_name": "Andrew Samaniego",
-  "generated_at": "2026-12-18T05:15:44.237966-08:00",
+  "generated_at": "2026-12-25T05:15:27.790425-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 674.79,
+      "prior": 674.53,
       "trend": [
-        219.17,
         226.81,
         793.44,
         895.3,
         809.46,
         780.2,
         674.79,
-        674.37
+        674.53,
+        681.05
       ],
-      "value": 674.37
+      "value": 681.05
     },
     {
       "format": "int",
       "key": "pixel_leads",
       "label": "Pixel leads",
-      "prior": 188,
+      "prior": 199,
       "trend": [
-        61,
         51,
         220,
         247,
         220,
         215,
         188,
-        199
+        199,
+        203
       ],
-      "value": 199
+      "value": 203
     },
     {
       "format": "money",
       "key": "cpl",
       "label": "Cost per lead (Meta)",
-      "prior": 3.59,
+      "prior": 3.39,
       "trend": [
-        3.59,
         4.45,
         3.61,
         3.62,
         3.68,
         3.63,
         3.59,
-        3.39
+        3.39,
+        3.35
       ],
-      "value": 3.39
+      "value": 3.35
     },
     {
       "format": "int",
       "key": "appointments_booked",
       "label": "Appointments booked",
-      "prior": 6,
+      "prior": 4,
       "trend": [
-        1,
         2,
         5,
         3,
         3,
         5,
         6,
-        4
+        4,
+        9
       ],
-      "value": 4
+      "value": 9
     },
     {
       "format": "money",
       "key": "cost_per_booking",
       "label": "Cost per booked call",
-      "prior": 112.46,
+      "prior": 168.63,
       "trend": [
-        219.17,
         113.41,
         158.69,
         298.43,
         269.82,
         156.04,
         112.46,
-        168.59
+        168.63,
+        75.67
       ],
-      "value": 168.59
+      "value": 75.67
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The top image opens 'If you've got unfiled tax returns or IRS debt... You're in a war' and offers a free guide; it brought 115 leads at $3.16. The new December refresh image, with the same military families copy for the free Hold the Line field manual, brought 28 at $2.53, against 36 at $4.76 on the older control. The new comic style image brought 11 at $2.49. Worth testing the comic style on the Hold the Line manual, since both new images beat the older ones.",
-    "doing": "Meta counted 199 leads at $3.39 each on $674.37 of ad spend, up from 188 at $3.59 the week before. Booked calls fell to 4 from 6, so each booked call cost $168.59, against $112.46.",
-    "look_into": "More leads did not turn into more calls: 199 leads led to 4 booked calls. The Hold the Line campaign cost $4.01 a lead, against $3.09 on the Crush IRS Anxiety campaign.",
-    "next": "We recommend moving Hold the Line spend from the older military control image ($4.76 a lead) to the new December refresh image ($2.53 a lead), and testing a follow-up that invites guide downloads to book a call."
+    "creative": "The top image opens 'If you've got unfiled tax returns or IRS debt... You're in a war' and offers a free guide; it brought 117 leads at $3.05. The military families image for the free Hold the Line field manual brought 39 at $3.96. A newer ad from an existing post, opening 'IRS problems can get complicated fast', brought 10 at $2.91, and the comic style image 9 at $2.84. Worth testing that 'complicated fast' opening on a second image, since it and the comic brought the cheapest leads.",
+    "doing": "Booked calls rose to 9 from 4 the week before, so each booked call cost $75.67, against $168.63. Meta counted 203 leads at $3.35 each on $681.05 of ad spend, close to 199 at $3.39 the week before.",
+    "look_into": "The Hold the Line campaign cost $4.03 a lead (66 leads on $266.18), against $3.03 on the Crush IRS Anxiety campaign. Booked calls cannot be split by campaign, so it is not yet clear which campaign the 9 calls came from.",
+    "next": "We recommend holding the budgets steady one more week to see whether booked calls stay near 9, and inside Hold the Line favoring the December refresh image ($3.55 a lead) over the older control ($3.96)."
   },
   "labels": {},
   "metrics": {
+    "appointments_booked": 9,
+    "appointments_showed": 0,
+    "cost_per_booking": 75.67,
+    "cost_per_message": null,
+    "cpl": 3.35,
+    "crm_leads": 0,
+    "crm_leads_raw": 0,
+    "ctr": 0.034162,
+    "google_conversions": 0,
+    "google_spend": 0,
+    "impressions": 14929,
+    "landing_page_views": 455,
+    "link_clicks": 510,
+    "messages": 0,
+    "meta_cpl": null,
+    "meta_crm_leads": null,
+    "meta_spend": 681.05,
+    "odoo_leads": 0,
+    "odoo_order_value": 0,
+    "odoo_orders": 0,
+    "odoo_won": 0,
+    "pixel_leads": 203,
+    "reach": 9637,
+    "spend": 681.05,
+    "tiktok_leads": 0,
+    "tiktok_spend": 0
+  },
+  "prior_metrics": {
     "appointments_booked": 4,
     "appointments_showed": 0,
-    "cost_per_booking": 168.59,
+    "cost_per_booking": 168.63,
     "cost_per_message": null,
     "cpl": 3.39,
     "crm_leads": 0,
     "crm_leads_raw": 0,
-    "ctr": 0.029968,
+    "ctr": 0.029964,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 14549,
+    "impressions": 14551,
     "landing_page_views": 394,
     "link_clicks": 436,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 674.37,
+    "meta_spend": 674.53,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
     "pixel_leads": 199,
     "reach": 9697,
-    "spend": 674.37,
-    "tiktok_leads": 0,
-    "tiktok_spend": 0
-  },
-  "prior_metrics": {
-    "appointments_booked": 6,
-    "appointments_showed": 0,
-    "cost_per_booking": 112.46,
-    "cost_per_message": null,
-    "cpl": 3.59,
-    "crm_leads": 0,
-    "crm_leads_raw": 0,
-    "ctr": 0.027929,
-    "google_conversions": 0,
-    "google_spend": 0,
-    "impressions": 15074,
-    "landing_page_views": 392,
-    "link_clicks": 421,
-    "messages": 0,
-    "meta_cpl": null,
-    "meta_crm_leads": null,
-    "meta_spend": 674.79,
-    "odoo_leads": 0,
-    "odoo_order_value": 0,
-    "odoo_orders": 0,
-    "odoo_won": 0,
-    "pixel_leads": 188,
-    "reach": 10351,
-    "spend": 674.79,
+    "spend": 674.53,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -209,62 +207,62 @@
     {
       "ad_name": "DCT -IMG-2026 IMG-LEARN",
       "campaign_name": "[REBUILT 11.2026]  - KS-COLD-CRUSH IRS ANXIETY (Andrew S)-LEADS-CBO - Samaniego pixel 11.10.26",
-      "cost_per_result": 3.16,
+      "cost_per_result": 3.05,
       "crm_leads": null,
       "hook": "Image. Opens \"If you've got unfiled tax returns or IRS debt... You're in a war.\" Offers a free guide to fight back against IRS debt.",
-      "link_clicks": 266,
+      "link_clicks": 311,
       "messages": 0,
-      "pixel_leads": 115,
-      "preview_url": "https://fb.me/259h6XuAD4QobbU",
-      "spend": 363.62
+      "pixel_leads": 117,
+      "preview_url": "https://fb.me/25uQVsRqp3iyrRj",
+      "spend": 356.34
     },
     {
       "ad_name": "CONTROL- IMG- EP 122223655400301642- DOWNLOAD",
       "campaign_name": "KS-COLD-HOLD THE LINE-LEADS-CBO- Scaled 11.6.26",
-      "cost_per_result": 4.76,
+      "cost_per_result": 3.96,
       "crm_leads": null,
       "hook": "Image. Opens \"Military families are trained to prepare for deployments\" but lack a tax plan. Offers the free Hold the Line field manual.",
-      "link_clicks": 90,
+      "link_clicks": 102,
       "messages": 0,
-      "pixel_leads": 36,
-      "preview_url": "https://fb.me/2dtfkRSNhLrj5pO",
-      "spend": 171.33
+      "pixel_leads": 39,
+      "preview_url": "https://fb.me/24Wek5XBAkuy09h",
+      "spend": 154.56
     },
     {
       "ad_name": "DCT-IMG-Dec Refresh-DOWNLOAD",
       "campaign_name": "KS-COLD-HOLD THE LINE-LEADS-CBO- Scaled 11.6.26",
-      "cost_per_result": 2.53,
+      "cost_per_result": 3.55,
       "crm_leads": null,
       "hook": "Image. Opens 'Military families are trained to prepare for deployments' but lack a tax plan. Offers the free Hold the Line field manual.",
-      "link_clicks": 41,
+      "link_clicks": 30,
       "messages": 0,
-      "pixel_leads": 28,
-      "preview_url": "https://fb.me/22XbLBFAZJhKAqa",
-      "spend": 70.89
+      "pixel_leads": 19,
+      "preview_url": "https://fb.me/2buvgdEdNXVEZJZ",
+      "spend": 67.47
+    },
+    {
+      "ad_name": "12/16/26-Control Ad -IMG-EP 12223002540230164-LEARN",
+      "campaign_name": "[REBUILT 11.2026]  - KS-COLD-CRUSH IRS ANXIETY (Andrew S)-LEADS-CBO - Samaniego pixel 11.10.26",
+      "cost_per_result": 2.91,
+      "crm_leads": null,
+      "hook": "Image from an existing post. Opens 'IRS problems can get complicated fast,' lists common mistakes, offers the free IRS Battle Plan guide.",
+      "link_clicks": 26,
+      "messages": 0,
+      "pixel_leads": 10,
+      "preview_url": "https://fb.me/zd27vkrpSyO5qj8",
+      "spend": 29.05
     },
     {
       "ad_name": "DCT-IMG-Comic Images-LEARN",
       "campaign_name": "[REBUILT 11.2026]  - KS-COLD-CRUSH IRS ANXIETY (Andrew S)-LEADS-CBO - Samaniego pixel 11.10.26",
-      "cost_per_result": 2.49,
+      "cost_per_result": 2.84,
       "crm_leads": null,
       "hook": "Comic style image. Opens 'IRS problems don't usually go away on their own,' lists garnishments and levies, offers the free IRS Battle Plan guide.",
-      "link_clicks": 17,
+      "link_clicks": 23,
       "messages": 0,
-      "pixel_leads": 11,
-      "preview_url": "https://fb.me/2bT8wzgFl4jXOPk",
-      "spend": 27.38
-    },
-    {
-      "ad_name": "10.01.26-Control Ad -IMG-EP 122220727940301642-LEARN",
-      "campaign_name": "[REBUILT 11.2026]  - KS-COLD-CRUSH IRS ANXIETY (Andrew S)-LEADS-CBO - Samaniego pixel 11.10.26",
-      "cost_per_result": 3.15,
-      "crm_leads": null,
-      "hook": "Image. Opens \"IRS problems don't usually go away on their own,\" lists garnishments and levies, offers the free IRS Battle Plan guide.",
-      "link_clicks": 12,
-      "messages": 0,
-      "pixel_leads": 6,
-      "preview_url": "https://fb.me/2ngQNFYqF8U0cAG",
-      "spend": 18.93
+      "pixel_leads": 9,
+      "preview_url": "https://fb.me/zrYTD8hoVcf7FWv",
+      "spend": 25.6
     }
   ],
   "unavailable": [
@@ -288,7 +286,7 @@
         "ok": true
       },
       {
-        "detail": "meta 674.37, google 0.00, tiktok 0.00, total 674.37",
+        "detail": "meta 681.05, google 0.00, tiktok 0.00, total 681.05",
         "name": "spend",
         "ok": true
       },
@@ -303,7 +301,7 @@
         "ok": true
       },
       {
-        "detail": "expected 3.39, got 3.39",
+        "detail": "expected 3.35, got 3.35",
         "name": "cpl",
         "ok": true
       },
@@ -333,7 +331,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-12-11=2, 2026-12-13=1, 2026-12-14=1, 2026-12-16=1, 2026-12-17=1; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-12-18=4, 2026-12-19=1, 2026-12-20=4, 2026-12-22=2; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -348,7 +346,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 199.00, CRM leads 0",
+        "detail": "meta pixel leads 203.00, CRM leads 0",
         "name": "tracking_drift",
         "ok": true
       }
@@ -356,8 +354,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-12-17",
-    "label": "Dec 11 to Dec 17",
-    "start": "2026-12-11"
+    "end": "2026-12-24",
+    "label": "Dec 18 to Dec 24",
+    "start": "2026-12-18"
   }
 }
